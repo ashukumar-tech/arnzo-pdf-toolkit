@@ -6,7 +6,8 @@
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite-react-ssg build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "verify:ssg": "node scripts/verify-ssg.mjs"
   },
   "dependencies": {
     "lucide-react": "^0.468.0",
