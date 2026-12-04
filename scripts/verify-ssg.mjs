@@ -3,7 +3,7 @@ import { resolve } from 'node:path'
 
 const outputPath = resolve('dist/index.html')
 const html = readFileSync(outputPath, 'utf8')
-const rootOpen = html.match(/<div\\b[^>]*\\bid=["']root["'][^>]*>/)
+const rootOpen = html.match(/<div\b[^>]*\bid=["']root["'][^>]*>/)
 if (!rootOpen) throw new Error('dist/index.html is missing the #root container')
 const rootStart = rootOpen.index
 
@@ -22,7 +22,7 @@ for (const match of html.matchAll(tagPattern)) {
 if (rootEnd < 0) throw new Error('Could not find the closing #root element')
 const rootHtml = html.slice(rootStart, rootEnd)
 
-const assetPaths = [...html.matchAll(/(?:src|href)=["'](\\/assets\\/[^"']+)["']/g)].map((match) => match[1])
+const assetPaths = [...html.matchAll(/(?:src|href)=["'](\/assets\/[^"']+)["']/g)].map((match) => match[1])
 const missingAssets = [...new Set(assetPaths)].filter((asset) => !existsSync(resolve('dist', asset.slice(1))))
 if (missingAssets.length) throw new Error(`Built HTML references missing assets: ${missingAssets.join(', ')}`)
 
