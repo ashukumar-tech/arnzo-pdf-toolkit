@@ -41,7 +41,7 @@ const pageIndexes = (input: string, total: number) => {
   return [...found].sort((a,b) => a-b)
 }
 export default function App() {
-  const [tool, setTool] = useState<Tool>(() => { const requested = typeof window !== 'undefined' ? new URLSearchParams(window.location.search).get('tool') : null; return tools.some(t => t.id === requested) ? requested as Tool : 'merge' })
+  const [tool, setTool] = useState<Tool>('merge')
   const [files, setFiles] = useState<Picked[]>([])
   const [previews, setPreviews] = useState<Record<string, string>>({})
   const [pages, setPages] = useState('')
@@ -55,6 +55,10 @@ export default function App() {
   const inputRef = useRef<HTMLInputElement>(null)
   const cancelRef = useRef(false)
   const dragIndexRef = useRef<number | null>(null)
+  useEffect(() => {
+    const requested = new URLSearchParams(window.location.search).get('tool')
+    if (tools.some(item => item.id === requested)) setTool(requested as Tool)
+  }, [])
   useEffect(() => {
     let cancelled = false
     const tasks: Array<{ destroy: () => Promise<void> }> = []
