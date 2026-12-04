@@ -12,13 +12,5 @@ export default defineConfig({
   },
   build: {
     target: 'es2020',
-    rollupOptions: {
-      output: {
-        manualChunks: {
-          'pdf-engine': ['pdf-lib'],
-          'pdf-renderer': ['pdfjs-dist']
-        }
-      }
-    }
   }
 })
