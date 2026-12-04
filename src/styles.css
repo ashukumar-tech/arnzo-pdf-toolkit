@@ -35,3 +35,13 @@ button:disabled{cursor:not-allowed}
 .file-row[draggable='true']{cursor:grab}.file-row[draggable='true']:active{cursor:grabbing}.drag-handle{color:#9b9ca5;font-size:18px;line-height:1;user-select:none;cursor:grab}
 
 .file-preview{width:42px;height:54px;object-fit:contain;background:#f5f5f5;border-radius:4px;border:1px solid #ffffff25;flex:0 0 auto}.file-row{min-height:68px}
+
+
+/* Crawlable on-page PDF tool guides */
+.guide-intro{max-width:780px;color:#a5a5ae;font-size:12px;line-height:1.85;margin:-8px 0 22px}
+.tool-guides-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.tool-guides-grid article{padding:17px 18px;border:1px solid #ffffff16;border-radius:11px;background:#17181d}
+.tool-guides-grid h3{margin:0 0 8px;color:#f0a0a6;font:600 15px 'Space Grotesk'}
+.tool-guides-grid p{margin:0;color:#a3a3ad;font-size:11px;line-height:1.8}
+.guide-privacy{margin:17px 0 0;padding:13px 15px;border:1px solid #4bd69b30;border-radius:9px;background:#4bd69b0b;color:#a8e3c7;font-size:11px;line-height:1.7}
+@media(max-width:700px){.tool-guides-grid{grid-template-columns:1fr}.tool-guides-grid article{padding:15px}}
