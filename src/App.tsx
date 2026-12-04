@@ -290,6 +290,7 @@ export default function App() {
         <div className="section-label">FREE BROWSER-BASED PDF UTILITIES</div>
         <h2>Work with PDF files online — privately</h2>
         <p className="guide-intro">Use ARNZO PDF Toolkit to organize and convert documents directly in your browser. Files are processed on your device: they are not uploaded to a server, and exported files have no added watermark.</p>
+        <ul className="guide-benefits"><li>Processing happens locally in your browser</li><li>No PDF file upload or account required</li><li>No watermark added to generated files</li></ul>
         <div className="tool-guides-grid">
           <article><h3>Merge PDF files</h3><p>Select two or more PDF files, arrange their order, and choose Process PDF to combine them into one document. The merge runs locally in your browser.</p></article>
           <article><h3>Split a PDF</h3><p>Choose Split PDF and enter the page numbers or ranges you want, such as 1, 3-5. Each selected page is saved as a separate PDF in a ZIP archive.</p></article>
