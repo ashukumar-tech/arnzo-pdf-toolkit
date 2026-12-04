@@ -45,3 +45,6 @@ button:disabled{cursor:not-allowed}
 .tool-guides-grid p{margin:0;color:#a3a3ad;font-size:11px;line-height:1.8}
 .guide-privacy{margin:17px 0 0;padding:13px 15px;border:1px solid #4bd69b30;border-radius:9px;background:#4bd69b0b;color:#a8e3c7;font-size:11px;line-height:1.7}
 @media(max-width:700px){.tool-guides-grid{grid-template-columns:1fr}.tool-guides-grid article{padding:15px}}
+
+.guide-benefits{display:flex;flex-wrap:wrap;gap:8px 24px;margin:0 0 22px;padding-left:19px;color:#b9d9c9;font-size:11px;line-height:1.8}
+.guide-benefits li{padding-left:2px}
