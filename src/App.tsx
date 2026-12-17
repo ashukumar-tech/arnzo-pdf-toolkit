@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
+import { initOptionalGa4 } from './lib/analytics'
 import { FilePlus2, Files, Scissors, RotateCw, Trash2, FileImage, ShieldCheck, LockKeyhole, ArrowDownToLine, X, ChevronDown, Menu, CheckCircle2, AlertCircle, LoaderCircle, FileText, Sparkles } from 'lucide-react'
 import pdfWorker from 'pdfjs-dist/build/pdf.worker.min.mjs?url'
 
@@ -56,6 +57,7 @@ export default function App() {
   const cancelRef = useRef(false)
   const dragIndexRef = useRef<number | null>(null)
   useEffect(() => {
+    initOptionalGa4()
     const requested = new URLSearchParams(window.location.search).get('tool')
     if (tools.some(item => item.id === requested)) setTool(requested as Tool)
   }, [])
