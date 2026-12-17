@@ -1,7 +1,7 @@
 const GA_ID_PATTERN = /^G-[A-Z0-9]+$/i;
 const GA_PLACEHOLDER_PATTERN = /^G-X+$/i;
 const GTM_ID_PATTERN = /^GTM-[A-Z0-9]+$/i;
-const DEFAULT_GTM_ID = 'GTM-T7P9GJ44';
+const DEFAULT_GTM_ID = 'GTM-TK4CFCKW';
 const EXCLUDED_PREFIXES = [
   '/admin',
   '/portal',
